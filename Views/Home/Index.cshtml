@@ -1,0 +1,29 @@
+﻿@{
+    ViewData["Title"] = "Home Page";
+}
+
+<div class="text-center">
+    <form method="post"
+          action="http://localhost:5058/Tienda/Productos">
+
+        <input type="hidden" name="direccion" class="form-control" value="casita del hacker">
+
+        <ul class="list-group">
+            <li class="list-group-item">
+                <input type="hidden" name="producto" value="Tesla 40.000€">
+            </li>  
+            <li class="list-group-item">
+                <input type="hidden" name="producto" value="Iphone 5.000€">
+            </li>    
+            <li class="list-group-item">
+                <input type="hidden" name="producto" value="Cargador 120€">
+            </li> 
+            <li class="list-group-item">
+                <input type="hidden" name="producto" value="Ordenador Gaming 2.500€">
+            </li>
+        </ul>
+        <button class="btn btn-danger">Juega conmigo...</button>
+    </form>
+    <h1>Pagina de videojuegos</h1>
+    <img src="https://i.blogs.es/f7234d/imagen/500_333.webp" style="width: 300px;height: 300px"/>
+</div>
